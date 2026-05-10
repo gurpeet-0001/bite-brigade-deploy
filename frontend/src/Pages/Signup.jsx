@@ -13,7 +13,7 @@ const Signup = () => {
     const handelSubmit = async (e) => {
         e.preventDefault();
         try {
-            const resss = await axios.post('http://localhost:5001/signup', { name, email, password })
+            const resss = await axios.post('https://bitebrigade-backend-vercel.vercel.app/signup', { name, email, password })
             console.log('data posted');
             navigate('/login');
             toast.success(resss.data.message);
