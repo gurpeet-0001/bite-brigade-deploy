@@ -28,7 +28,7 @@ const Admin = () => {
     }
 
     try {
-        const ress = axios.post('http://localhost:5001/fooditem',{img_link:formData.imageUrl , item: formData.name , description: formData.description, price : formData.price})
+        const ress = axios.post('https://bitebrigade-backend-vercel.vercel.app/fooditem',{img_link:formData.imageUrl , item: formData.name , description: formData.description, price : formData.price})
         alert(ress.message)
 
     } catch (error) {
