@@ -9,7 +9,7 @@ const Menu = ({ addToCart, isLoggedin }) => {
   const [products, setProducts] = useState([]);
 
   async function fetch() {
-    const url = 'http://localhost:5001/fooditem'
+    const url = 'https://bitebrigade-backend-vercel.vercel.app/fooditem'
     const res = await axios.get(url, {
       headers: {
         'Authorization': localStorage.getItem('token')
