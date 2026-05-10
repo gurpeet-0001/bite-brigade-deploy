@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+* {
+    
+    font-family: "Hubot Sans", sans-serif;
+}
+
+.stroke-wColor {
+  -webkit-text-stroke: 3px white;
+}
