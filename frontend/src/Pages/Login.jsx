@@ -14,7 +14,7 @@ const Login = ({isLoggedin , setLoggedin}) => {
     const handelSubmit = async (e)=>{
         e.preventDefault();
         try {
-            const resss = await axios.post('http://localhost:5001/login',{email, password}); //it is a promise , means it is sending request but will respond later and store response to const resss                             
+            const resss = await axios.post('https://bitebrigade-backend-vercel.vercel.app/login',{email, password}); //it is a promise , means it is sending request but will respond later and store response to const resss                             
             toast.success(resss.data.message);                                               //the response we recieve looks like { data : {message: "msg"} ,status : 200 , headers : {} etc.}
             setTimeout(()=>{                                                                 //so we write => ress.data.message
                 navigate('/');
